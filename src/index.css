@@ -1,0 +1,133 @@
+
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+.calculator__container{
+  max-width: 300px;
+}
+.calculator__btns{
+  display: flex;
+  flex-wrap:wrap;
+}
+/* Общие стили */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f0f12;
+}
+
+/* Обёртка */
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Заголовок */
+.calculator__title {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+/* Контейнер калькулятора */
+.calculator__container {
+  background: #1c1c24;
+  padding: 20px;
+  border-radius: 16px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Поле ввода */
+.calculator__input {
+  overflow-x:hidden;
+  overflow-y:hidden;
+
+  width: 100%;
+  height: 60px;
+  background: #0f0f12;
+  border: none;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 28px;
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  text-align: right;
+}
+
+.calculator__input:focus {
+  outline: none;
+}
+
+/* Кнопки */
+.calculator__btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.increment__btns{
+  display:flex;
+  gap:5px;
+
+  justify-content: center;
+  button{
+    color:#ffff;
+    flex-basis:49.9999%;
+    margin-bottom:30px;
+    background-color: purple;
+
+
+  }
+}
+
+button {
+  height: 56px;
+  border-radius: 12px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+/* Цифры */
+.num {
+  background: #2a2a35;
+  color: #ffffff;
+}
+
+.num:hover {
+  background: #343444;
+}
+
+/* Служебные кнопки */
+.calculator-btn.tool_nums {
+  background: #ff9500;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.calculator-btn.tool_nums:hover {
+  background: #ffa733;
+}
+
+/* Нажатие */
+button:active {
+  transform: scale(0.95);
+}
+
+.calculator-btn.tool_nums.equal{
+  background:greenyellow;
+}
